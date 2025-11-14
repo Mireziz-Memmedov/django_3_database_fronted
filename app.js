@@ -2,7 +2,7 @@ $(document).ready(function () {
 
     $(document).on('keypress', function (e) {
         if (e.which = 13) {
-            let url = `https://api-three-backend.vercel.app/api/news`;
+            let url = `https://django-3-database-backend.vercel.app/api/news/`;
 
             async function mynews() {
                 let responce = await fetch(url);
@@ -15,10 +15,10 @@ $(document).ready(function () {
                         box.innerHTML = `
                             <div class="box">
                                 <div class="imgbox">
-                                    <img src="${item.img}" alt="">
+                                    <img src="${item.image}" alt="">
                                 </div>
-                                <h1>${item.tit}</h1>
-                                <h4>${item.des}</h4>
+                                <h1>${item.title}</h1>
+                                <h4>${item.description}</h4>
                                 <div class="infobox">
                                     <div class="lbtn">Good</div>
                                     <div class="dbtn">Bad</div>
@@ -36,7 +36,7 @@ $(document).ready(function () {
 
     $("h2").click(async function (e) {
         e.preventDefault();
-        let url = `https://api-three-backend.vercel.app/api/news`;
+        let url = `https://django-3-database-backend.vercel.app/api/news/`;
 
         async function mynews() {
             let responce = await fetch(url);
@@ -50,10 +50,10 @@ $(document).ready(function () {
                     box.innerHTML = `
                             <div class="box">
                                 <div class="imgbox">
-                                    <img src="${item.img}" alt="">
+                                    <img src="${item.image}" alt="">
                                 </div>
-                                <h1>${item.tit}</h1>
-                                <h4>${item.des}</h4>
+                                <h1>${item.title}</h1>
+                                <h4>${item.description}</h4>
                                 <div class="infobox">
                                     <div class="lbtn">Good</div>
                                     <div class="dbtn">Bad</div>
